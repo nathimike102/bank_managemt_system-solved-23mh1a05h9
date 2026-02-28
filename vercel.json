@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "env": {
+    "DATABASE_URL": "@DATABASE_URL",
+    "NODE_ENV": "production"
+  },
+  "functions": {
+    "api/handler.ts": {
+      "runtime": "nodejs18.x",
+      "memory": 1024,
+      "maxDuration": 30
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "api/handler.ts"
+    }
+  ]
+}
