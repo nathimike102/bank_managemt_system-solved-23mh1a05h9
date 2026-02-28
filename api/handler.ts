@@ -1,12 +1,12 @@
 import express, { Request, Response } from 'express';
 import dotenv from 'dotenv';
-import { Database } from './infrastructure/database.js';
-import { EventStore } from './infrastructure/event-store.js';
-import { BankAccountRepository } from './infrastructure/repository.js';
-import { Projector } from './infrastructure/projector.js';
-import { CommandHandler } from './application/commands.js';
-import { QueryHandler } from './application/queries.js';
-import { createRouter } from './api/routes.js';
+import { Database } from '../src/infrastructure/database.js';
+import { EventStore } from '../src/infrastructure/event-store.js';
+import { BankAccountRepository } from '../src/infrastructure/repository.js';
+import { Projector } from '../src/infrastructure/projector.js';
+import { CommandHandler } from '../src/application/commands.js';
+import { QueryHandler } from '../src/application/queries.js';
+import { createRouter } from '../src/api/routes.js';
 
 dotenv.config();
 

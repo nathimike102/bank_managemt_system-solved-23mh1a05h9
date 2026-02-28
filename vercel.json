@@ -6,7 +6,7 @@
     "NODE_ENV": "production"
   },
   "functions": {
-    "api/handler.ts": {
+    "dist/api/handler.js": {
       "runtime": "nodejs18.x",
       "memory": 1024,
       "maxDuration": 30
@@ -15,7 +15,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "api/handler.ts"
+      "dest": "dist/api/handler.js"
     }
   ]
 }
